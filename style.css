@@ -1,0 +1,281 @@
+body {
+  padding-top: 80px;
+  font-family: "Segoe UI", sans-serif;
+  scroll-behavior: smooth;
+  background: #f8f9fa;
+}
+
+/* NAVBAR */
+.navbar-brand {
+  font-size: 24px;
+  letter-spacing: 1px;
+}
+
+.nav-link {
+  font-weight: 500;
+  margin-left: 15px;
+  transition: 0.3s;
+  color: white;
+}
+
+.nav-link:hover {
+  color: #ffd700 !important;
+}
+
+/* HERO SECTION */
+.hero {
+  background: linear-gradient(135deg, #007bff, #00c6ff);
+  padding: 140px 0;
+}
+
+/* HERO TEXT */
+.hero h1 {
+  font-size: 52px;
+  
+}
+
+.hero h4 {
+  font-weight: 400;
+}
+
+.hero p {
+  font-size: 17px;
+  opacity: 0.9;
+  
+}
+
+/* SOCIAL ICONS */
+.social-icons a {
+  color: white;
+  font-size: 25px;
+  margin-right: 30px;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: #ffd700;
+  transform: scale(1.2);
+}
+
+.btn-outline-light {
+  border: 2px solid white;
+  color: white;
+  font-weight: 600;
+  padding: 10px 22px;
+  transition: 0.3s ease;
+}
+
+.btn-outline-light:hover {
+  background: white;
+  color: #007bff;
+  transform: scale(1.05);
+}
+
+/* PROFILE IMAGE */
+.profile-img {
+  width: 300px;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 6px solid white;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.35);
+  transition: 0.4s;
+}
+
+.profile-img:hover {
+  transform: scale(1.08);
+}
+
+/* SECTION TITLES */
+section h2 {
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+/* ABOUT SECTION */
+.about-section {
+  padding: 80px 20px;
+  background: #f9f9f9;
+  border-radius: 15px;
+  /* box-shadow: 0 10px 25px rgba(0,0,0,0.05); */
+  opacity: 0;
+  transform: translateY(40px);
+  transition: 0.8s ease;
+}
+
+.about-section.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.about-title {
+  font-weight: 600;
+  /* color: #0d6efd; */
+  font-size: 32px;
+  position: relative;
+  display: inline-block;
+  text-align: left;
+}
+
+.about-title::after {
+  content: "";
+  width: 70px;
+  height: 4px;
+  /* background: #0d6efd; */
+  display: block;
+  margin: 10px auto 0;
+  border-radius: 20px;
+}
+
+.about-text {
+  font-size: 17px;
+  color: #555;
+  line-height: 1.9;
+  max-width: 850px;
+  margin: auto;
+}
+
+/* SKILLS */
+.skills span {
+  background: #007bff;
+  color: white;
+  padding: 10px 18px;
+  margin: 6px;
+  display: inline-block;
+  border-radius: 25px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.skills span:hover {
+  background: #0056b3;
+  transform: scale(1.08);
+}
+/* TECHNICAL SKILL BARS */
+.skill-bar {
+  margin-bottom: 18px;
+}
+
+.skill-bar p {
+  font-weight: 600;
+  display: flex;
+  justify-content: space-between;
+}
+
+.progress {
+  height: 10px;
+  border-radius: 20px;
+  background: #e9ecef;
+}
+
+.progress-bar {
+  background: linear-gradient(135deg, #007bff, #00c6ff);
+  border-radius: 20px;
+  transition: width 1.2s ease;
+}
+
+/* CIRCULAR SKILLS */
+.circle-skill {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.circle {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: conic-gradient(#007bff 0deg, #ddd 0deg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  text-align: center;
+  position: relative;
+}
+
+.circle::before {
+  content: "";
+  width: 90px;
+  height: 90px;
+  background: white;
+  border-radius: 50%;
+  position: absolute;
+}
+
+.circle span {
+  position: relative;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+
+
+/* PROJECT CARDS */
+.project-card {
+  border-radius: 18px;
+  overflow: hidden;
+  background: white;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+  transition: 0.4s ease;
+  position: relative;
+}
+
+.project-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  transition: 0.4s ease;
+}
+
+.project-card:hover img {
+  transform: scale(1.08);
+  filter: brightness(0.7);
+}
+
+.project-content {
+  padding: 18px;
+  transition: 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.18);
+}
+
+.project-content h5 {
+  font-weight: 700;
+}
+
+.project-content p {
+  font-size: 14px;
+  color: #555;
+}
+
+.project-content {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  color: white;
+  padding: 20px;
+  background: linear-gradient(transparent, rgba(0,0,0,0.85));
+  transform: translateY(40%);
+  transition: 0.4s;
+}
+
+.project-card:hover .project-content {
+  transform: translateY(0);
+}
+
+/* CONTACT FORM */
+form input, form textarea {
+  border-radius: 10px;
+}
+
+/* FOOTER */
+footer {
+  font-size: 14px;
+  color: #555;
+}
